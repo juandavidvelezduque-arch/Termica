@@ -1,0 +1,6 @@
+{
+  "name": "TermoSync UTi712S - Coningeniería",
+  "description": "Importador termográfico USB OTG 100% offline para cámaras UNI-T UTi712S. Convierte lotes .BMP a .JPG en exportación 2x con franja industrial adaptativa y envío rápido por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
