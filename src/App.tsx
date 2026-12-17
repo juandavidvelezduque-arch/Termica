@@ -31,6 +31,7 @@ import {
 import { WatermarkPreviewStrip } from './components/WatermarkPreviewStrip';
 import { PhotoModal } from './components/PhotoModal';
 import { ConfirmDialog } from './components/ConfirmDialog';
+import { PWAInstallButton } from './components/PWAInstallButton';
 
 function loadSavedHistory(): Set<string> {
   try {
@@ -429,14 +430,17 @@ export default function App() {
             </div>
           </div>
 
-          <div className="hidden sm:flex items-center gap-4 text-xs text-slate-400 font-mono tabular-nums shrink-0">
-            <span>Exportación 2x</span>
-            <span aria-hidden="true" className="text-slate-600">
-              ·
-            </span>
-            <span>
-              Historial: <strong className="text-slate-200">{historySet.size}</strong>
-            </span>
+          <div className="flex items-center gap-4 shrink-0">
+            <div className="hidden sm:flex items-center gap-4 text-xs text-slate-400 font-mono tabular-nums">
+              <span>Exportación 2x</span>
+              <span aria-hidden="true" className="text-slate-600">
+                ·
+              </span>
+              <span>
+                Historial: <strong className="text-slate-200">{historySet.size}</strong>
+              </span>
+            </div>
+            <PWAInstallButton />
           </div>
         </div>
       </header>

@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "TermoSync UTi712S - Coningeniería",
+  "short_name": "TermoSync",
+  "description": "Importador termográfico USB OTG 100% offline para cámaras UNI-T UTi712S.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#111111",
+  "theme_color": "#090d13",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
